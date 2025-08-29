@@ -1,0 +1,13 @@
+import { DM_Sans, Inter } from "next/font/google";
+
+export const dmSans = DM_Sans({
+  subsets: ["latin"],
+  weight: ["400", "500"],
+  style: ["normal"],
+});
+
+export const inter = Inter({
+  subsets: ["latin"],
+  weight: ["500", "600"],
+  style: ["normal"],
+});
