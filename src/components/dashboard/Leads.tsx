@@ -21,7 +21,7 @@ function Leads() {
 export default Leads;
 
 const LeadCard = ({ srcIdx, name }: { srcIdx: number; name: string }) => (
-  <div className=" flex justify-between items-center px-4 mb-6">
+  <div className=" flex justify-between items-center p-2 mb-3 rounded-[8px] bg-[#F6F7FB]">
     <div className=" flex gap-2 items-center">
       <Image
         src={`/assets/lead-user-${srcIdx + 1}.png`}

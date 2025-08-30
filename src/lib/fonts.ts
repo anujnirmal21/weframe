@@ -8,6 +8,6 @@ export const dmSans = DM_Sans({
 
 export const inter = Inter({
   subsets: ["latin"],
-  weight: ["500", "600"],
+  weight: ["400", "500", "600"],
   style: ["normal"],
 });

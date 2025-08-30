@@ -26,7 +26,7 @@ function Feedback() {
         </div>
       </div>
 
-      <div className=" px-6 mt-2">
+      <div className=" mx-6 p-2 mt-1 rounded-[8px] bg-[#F6F7FB]">
         <h2 className=" mb-1.5">Feedback</h2>
         <div className=" flex gap-2 items-start">
           <div className=" min-h-2.5 min-w-2.5 bg-[#D9D9D9] rounded-full mt-1.5"></div>

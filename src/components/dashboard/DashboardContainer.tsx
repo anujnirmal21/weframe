@@ -7,7 +7,7 @@ import Leads from "./Leads";
 
 function DashboardContainer() {
   return (
-    <div className="grid grid-cols-8 grid-rows-6 gap-5 max-h-[590px] mt-6">
+    <div className="grid grid-cols-8 grid-rows-6 gap-5 max-h-[586px] mt-6">
       <Progress />
       <Onboard />
       <WellBeing />

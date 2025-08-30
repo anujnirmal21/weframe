@@ -35,7 +35,7 @@ const UserAvatars = () => (
           className="-ml-2 w-6 h-6 rounded-full border-2 border-white flex items-center justify-center overflow-hidden"
         >
           <Image
-            src="/assets/Avatar.png"
+            src={`/assets/fr-${id + 1}.png`}
             alt="user-avatar"
             width={24}
             height={24}

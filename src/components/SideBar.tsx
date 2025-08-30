@@ -16,7 +16,7 @@ const SideBar = () => {
   };
 
   return (
-    <div className=" min-w-[248px] px-4 bg-[#11455D] h-[1422px] py-4 ">
+    <div className=" min-w-[248px] px-4 bg-[#11455D] h-[1422px] py-4 relative ">
       <Image
         src="/logo.png"
         alt="logo-image"
@@ -41,6 +41,9 @@ const SideBar = () => {
           </ul>
         ))}
       </div>
+      <ul className=" text-base text-[#FFFFFF80] font-normal absolute bottom-8 left-5 cursor-pointer">
+        Logout
+      </ul>
     </div>
   );
 };

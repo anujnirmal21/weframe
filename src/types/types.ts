@@ -8,3 +8,5 @@ export type SideBarOption =
   | "Zee Sales Targets"
   | "MAI Settings"
   | "Pending Questions";
+
+export type BadgeType = "legal" | "vendor" | "financial" | "technology";
