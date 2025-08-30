@@ -27,7 +27,7 @@ const SideBar = () => {
       />
       <div className=" mt-5 flex flex-col gap-3">
         {sideBarOptions.map((option) => (
-          <ul
+          <div
             key={option}
             className={cn(
               dmSans.className,
@@ -38,12 +38,12 @@ const SideBar = () => {
             onClick={() => handleClick(option)}
           >
             {option}
-          </ul>
+          </div>
         ))}
       </div>
-      <ul className=" text-base text-[#FFFFFF80] font-normal absolute bottom-8 left-5 cursor-pointer">
+      <div className=" text-base text-[#FFFFFF80] font-normal absolute bottom-8 left-5 cursor-pointer">
         Logout
-      </ul>
+      </div>
     </div>
   );
 };

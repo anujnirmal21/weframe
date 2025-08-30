@@ -21,6 +21,7 @@ export function DropDown({ stage }: { stage: string }) {
         <Button
           variant="outline"
           className=" text-[#455468] font-medium text-sm min-w-[141px] flex justify-between cursor-pointer"
+          aria-label="links"
         >
           {position}
           <ChevronDown />
