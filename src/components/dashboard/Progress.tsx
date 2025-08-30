@@ -3,8 +3,6 @@ import { ChartRadialText } from "../ui/radial-chart";
 import { Card } from "../ui/card";
 import { Check } from "lucide-react";
 
-type Props = {};
-
 const cmp_list: string[] = [
   "Profile Setup",
   "Initial Training",
@@ -12,7 +10,7 @@ const cmp_list: string[] = [
 ];
 const rem_list: string[] = ["Financial Integration", "Final Review"];
 
-function Progress({}: Props) {
+function Progress() {
   return (
     <Card className="col-span-2 row-span-6 py-6 gap-6 justify-between  ">
       <ChartRadialText />

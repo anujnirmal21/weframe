@@ -1,9 +1,7 @@
 import Image from "next/image";
 import React from "react";
 
-type Props = {};
-
-const NavBar = (props: Props) => {
+const NavBar = () => {
   return (
     <div className=" w-full h-[80px] flex justify-end items-center">
       <div className=" flex items-center gap-4">

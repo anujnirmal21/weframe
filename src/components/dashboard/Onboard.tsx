@@ -4,9 +4,7 @@ import CardHeader from "./CardHeader";
 import Image from "next/image";
 import TrendBtn from "../common/TrendBtn";
 
-type Props = {};
-
-function Onboard({}: Props) {
+function Onboard() {
   return (
     <Card className="col-span-3 row-span-3 col-start-3 py-6">
       <CardHeader title="Total Franchisees Onboard" />

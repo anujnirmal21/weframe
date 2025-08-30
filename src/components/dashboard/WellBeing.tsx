@@ -1,8 +1,6 @@
 import React from "react";
 import { Card } from "../ui/card";
 import CardHeader from "./CardHeader";
-import { TrendingUp } from "lucide-react";
-import Image from "next/image";
 import TrendBtn from "../common/TrendBtn";
 
 function WellBeing() {
