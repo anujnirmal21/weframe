@@ -21,10 +21,18 @@ function FileRowCard({ file }: { file: FileItem }) {
       <FileInfo title={file.title} type={file.type} size={file.size} />
       <TableCell>{Badge[file.doctype]}</TableCell>
       <TableCell>
-        <Switch checked={aiChecked} onCheckedChange={setAiChecked} />
+        <Switch
+          checked={aiChecked}
+          onCheckedChange={setAiChecked}
+          aria-label="Enable file increment"
+        />
       </TableCell>
       <TableCell>
-        <Switch checked={dashincChecked} onCheckedChange={setDashincChecked} />
+        <Switch
+          checked={dashincChecked}
+          onCheckedChange={setDashincChecked}
+          aria-label="Enable file increment"
+        />
       </TableCell>
       <TableCell>
         <DropDown stage={file.stage} />

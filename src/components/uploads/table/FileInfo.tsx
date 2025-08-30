@@ -10,7 +10,7 @@ interface FileInfoProps {
 
 export const FileInfo: React.FC<FileInfoProps> = ({ title, type, size }) => (
   <TableCell className=" flex gap-3 items-center">
-    <Checkbox className="mr-2" />
+    <Checkbox className="mr-2" aria-label="file check-box" />
     <Image
       src={`/icons/${type}-icon.png`}
       alt={`${type}-ion`}

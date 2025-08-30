@@ -24,7 +24,7 @@ function TableContainer() {
       <TableHeader>
         <TableRow className="bg-[#F9FAFB] text-xs ">
           <TableHead className="w-[33.4%]">
-            <Checkbox className="mr-2" />
+            <Checkbox className="mr-2" aria-label="all file check-box" />
             Document Name
           </TableHead>
           <TableHead className="w-[12.9%] ">Document Type</TableHead>
