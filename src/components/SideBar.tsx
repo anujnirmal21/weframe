@@ -31,13 +31,18 @@ const SideBar = () => {
             key={option}
             className={cn(
               dmSans.className,
-              " w-full text-base  px-4 py-2 rounded-[6px] text-[#FFFFFF99] cursor-pointer font-normal ",
+              " w-full text-base  px-4 py-2 rounded-[6px] text-[#FFFFFF99] cursor-pointer font-normal flex gap-4 ",
               currOption === option &&
                 "bg-[#FFFFFF1A] text-[#5DD2DD] font-medium"
             )}
             onClick={() => handleClick(option)}
           >
-            {option}
+            {option}{" "}
+            {option === "Pending Questions" && (
+              <div className=" h-[22px] w-6 bg-[#F9FAFB] rounded-full text-xs font-medium text-[#344054] flex justify-center items-center">
+                3
+              </div>
+            )}
           </div>
         ))}
       </div>
