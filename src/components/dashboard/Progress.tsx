@@ -39,7 +39,7 @@ function Progress() {
 export default Progress;
 
 const CompletedList = ({ item }: { item: string }) => (
-  <ul className=" flex gap-2 items-center justify-between">
+  <div className=" flex gap-2 items-center justify-between">
     <div className=" flex gap-2 items-center">
       <div className=" h-2.5 w-2.5 bg-[#D9D9D9] rounded-full"></div>
       <span className=" text-sm text-[#455468]">{item}</span>
@@ -47,10 +47,10 @@ const CompletedList = ({ item }: { item: string }) => (
     <div className=" h-4 w-4 bg-[#0A9952] rounded-full flex items-center justify-center">
       <Check className=" text-white" size={13} />
     </div>
-  </ul>
+  </div>
 );
 const RemainingList = ({ item }: { item: string }) => (
-  <ul className=" flex gap-2 items-center justify-between ">
+  <div className=" flex gap-2 items-center justify-between ">
     <div className=" flex gap-2 items-center">
       <div className=" h-2.5 w-2.5 bg-[#D9D9D9] rounded-full"></div>
       <span className=" text-sm text-[#455468]">{item}</span>
@@ -58,5 +58,5 @@ const RemainingList = ({ item }: { item: string }) => (
     <div className=" h-4 w-4 bg-[#0A995240] rounded-full flex items-center justify-center">
       <Check className=" text-white" size={13} />
     </div>
-  </ul>
+  </div>
 );
